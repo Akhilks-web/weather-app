@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skyline Weather</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-theme="night">
+  <!-- Two blurred glowing blobs that drift in the background -->
+  <div class="glow one"></div>
+  <div class="glow two"></div>
+
+  <main>
+    <header>
+      <div class="search">
+        <input id="search" placeholder="Search for a city…" autocomplete="off">
+        <ul id="suggestions" class="glass"></ul>
+      </div>
+      <button id="locate" class="glass">📍 My location</button>
+    </header>
+
+    <!-- JavaScript fills this with the skeleton, error, or weather cards -->
+    <div id="app"></div>
+  </main>
+</body>
+</html>
